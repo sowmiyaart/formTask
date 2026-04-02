@@ -27,16 +27,9 @@ function Registration(){
 
     let submit=document.createElement("button");
     submit.innerText="Print Details";
-    //document.body.append(heading);
     div1.append(label1,input1);
-    //document.body.append(div1);
-    //document.body.append(document.createElement("br"));
     div2.append(label2,input2);
-    //document.body.append(div2);
-    //document.body.append(document.createElement("br"));
     div3.append(label3,input3);
-    //document.body.append(div3);
-    //document.body.append(document.createElement("br"));
     document.body.append(heading,div1,div2,div3,document.createElement("br"),submit);
 
     // for printing details
